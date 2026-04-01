@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single row in the cart RecyclerView -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="10dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvRowItem"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="4"
+        android:text="Item"
+        android:textSize="@dimen/pos_cart_text"
+        android:textColor="@color/pos_text_primary"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <TextView
+        android:id="@+id/tvRowQty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="1"
+        android:textSize="@dimen/pos_cart_text"
+        android:gravity="center"
+        android:textColor="@color/pos_text_primary" />
+
+    <TextView
+        android:id="@+id/tvRowPrice"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="$0.00"
+        android:textSize="@dimen/pos_cart_text"
+        android:gravity="end"
+        android:textColor="@color/pos_text_primary" />
+
+    <TextView
+        android:id="@+id/tvRowTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.5"
+        android:text="$0.00"
+        android:textSize="@dimen/pos_cart_text"
+        android:gravity="end"
+        android:textStyle="bold"
+        android:textColor="@color/pos_text_primary" />
+</LinearLayout>

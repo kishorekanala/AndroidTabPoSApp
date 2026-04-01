@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.POSApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pos_primary</item>
+        <item name="colorPrimaryDark">@color/pos_primary_dark</item>
+        <item name="colorAccent">@color/pos_accent</item>
+        <item name="android:windowBackground">@color/pos_background</item>
+        <item name="android:statusBarColor">@color/pos_primary_dark</item>
+    </style>
+
+    <!-- Rounded green button (Add to Cart) -->
+    <style name="PosButton.Green" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_cash_green</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Blue card-pay button -->
+    <style name="PosButton.Blue" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_card_blue</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Teal print button -->
+    <style name="PosButton.Teal" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_print_teal</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Orange void button -->
+    <style name="PosButton.Orange" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_void_orange</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Red cancel button -->
+    <style name="PosButton.Red" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_cancel_red</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Grey new-transaction button -->
+    <style name="PosButton.Grey" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/btn_new_txn_grey</item>
+        <item name="android:textColor">@color/pos_text_on_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Outlined secondary button -->
+    <style name="PosButton.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/pos_primary</item>
+        <item name="android:textColor">@color/pos_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+</resources>

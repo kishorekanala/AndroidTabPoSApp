@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- POS brand palette -->
+    <color name="pos_primary">#1B5E20</color>
+    <color name="pos_primary_dark">#0D3B13</color>
+    <color name="pos_accent">#FF6F00</color>
+
+    <color name="pos_background">#F5F5F5</color>
+    <color name="pos_surface">#FFFFFF</color>
+    <color name="pos_card_bg">#FAFAFA</color>
+
+    <color name="pos_text_primary">#212121</color>
+    <color name="pos_text_secondary">#757575</color>
+    <color name="pos_text_on_primary">#FFFFFF</color>
+
+    <color name="pos_divider">#BDBDBD</color>
+    <color name="pos_log_bg">#ECEFF1</color>
+
+    <color name="btn_cash_green">#2E7D32</color>
+    <color name="btn_card_blue">#1565C0</color>
+    <color name="btn_print_teal">#00695C</color>
+    <color name="btn_void_orange">#E65100</color>
+    <color name="btn_cancel_red">#C62828</color>
+    <color name="btn_new_txn_grey">#455A64</color>
+
+    <color name="cart_header_bg">#E8F5E9</color>
+    <color name="cart_row_alt">#F1F8E9</color>
+</resources>

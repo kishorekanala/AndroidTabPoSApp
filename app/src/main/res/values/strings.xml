@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POS Terminal</string>
+    <string name="header_title">Point of Sale Terminal</string>
+    <string name="section_add_item">Add Item</string>
+    <string name="section_cart">Cart</string>
+    <string name="section_transaction">Transaction</string>
+    <string name="hint_item_name">Item name</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_price">Unit price</string>
+    <string name="hint_discount">Discount %</string>
+    <string name="hint_amount_tendered">Amount tendered</string>
+    <string name="btn_add_item">Add to Cart</string>
+    <string name="btn_clear_fields">Clear Fields</string>
+    <string name="btn_pay_cash">Pay (Cash)</string>
+    <string name="btn_pay_card">Pay (Card)</string>
+    <string name="btn_print_receipt">Print Receipt</string>
+    <string name="btn_void_last">Void Last Item</string>
+    <string name="btn_new_transaction">New Transaction</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="label_subtotal">Subtotal:</string>
+    <string name="label_tax">Tax (8%):</string>
+    <string name="label_total">Total:</string>
+    <string name="label_change">Change:</string>
+    <string name="log_placeholder">— Event log —</string>
+    <string name="cart_empty">No items in cart</string>
+    <string name="col_item">ITEM</string>
+    <string name="col_qty">QTY</string>
+    <string name="col_price">PRICE</string>
+    <string name="col_total">TOTAL</string>
+</resources>

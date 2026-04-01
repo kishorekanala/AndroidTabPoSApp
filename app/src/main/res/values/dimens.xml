@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pos_padding">16dp</dimen>
+    <dimen name="pos_header_text">26sp</dimen>
+    <dimen name="pos_section_title">18sp</dimen>
+    <dimen name="pos_body_text">16sp</dimen>
+    <dimen name="pos_button_text">16sp</dimen>
+    <dimen name="pos_input_text">16sp</dimen>
+    <dimen name="pos_log_text">13sp</dimen>
+    <dimen name="pos_cart_text">15sp</dimen>
+    <dimen name="pos_total_text">20sp</dimen>
+    <dimen name="pos_card_elevation">4dp</dimen>
+    <dimen name="pos_card_radius">12dp</dimen>
+    <dimen name="pos_button_height">52dp</dimen>
+</resources>
